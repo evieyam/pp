@@ -1,0 +1,6 @@
+{
+  "name": "投資達人小樂樂 每日新聞",
+  "description": "提供最新的本地新聞，結合投資達人小樂樂的獨家財經分析，為你的錢包與投資路向指點迷津！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
